@@ -1,0 +1,47 @@
+{
+    "name": "furkanmeclis/surat-kargo",
+    "description": "Sürat Kargo SOAP Laravel Client - WSDL generated classes with retry & log middleware",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "surat",
+        "kargo",
+        "soap",
+        "shipping",
+        "wsdl"
+    ],
+    "authors": [
+        {
+            "name": "Furkan Meclis",
+            "email": "furkanmeclis@icloud.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "FurkanMeclis\\SuratKargo\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-soap": "*",
+        "illuminate/support": "^11.0|^12.0",
+        "spatie/laravel-package-tools": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "wsdl2phpgenerator/wsdl2phpgenerator": "^3.4"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FurkanMeclis\\SuratKargo\\SuratKargoServiceProvider"
+            ],
+            "aliases": {
+                "SuratKargo": "FurkanMeclis\\SuratKargo\\Facades\\SuratKargo"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
